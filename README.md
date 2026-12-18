@@ -1,5 +1,7 @@
 # Happy Hacking Space Skills
 
+English · [Kurmancî](README.kmr.md)
+
 Agent Skills for Happy Hacking Space's open-source security tools. Each skill teaches your coding agent how to use one of our tools, from spinning up vulnerable labs to impersonating browsers and sandboxing code.
 
 Compatible with Claude Code, OpenAI Codex, Google Gemini CLI, and Cursor. Built on the open [Agent Skill](https://agentskills.io/home) format.
